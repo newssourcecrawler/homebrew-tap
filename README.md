@@ -136,6 +136,5 @@ Editor wrappers should call:
 ```sh
 bea-n read auto --format json
 ```
-```
 
 and pass selected evidence text through stdin.
